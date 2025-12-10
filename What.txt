@@ -1,0 +1,10 @@
+🧠 How It Works
+Ingestion: The app reads your PDF and splits it into chunks of 1000 characters.
+
+Embedding: Each chunk is converted into a vector (a list of numbers representing meaning).
+
+Storage: Vectors are stored locally in LanceDB.
+
+Retrieval: When you ask a question, the system searches the database for the most relevant chunk.
+
+Generation: The relevant chunk + your question are sent to Gemini, which generates the final answer.
