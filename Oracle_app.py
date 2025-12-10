@@ -1,5 +1,6 @@
 import streamlit as st
-from rag_backend import RAGBrain
+from agent_backend import AgentBrain
+#from rag_backend import RAGBrain
 import os
 
 # Page Config
@@ -9,7 +10,7 @@ st.caption("Upload a PDF manual and ask questions about it.")
 
 # Initialize Brain in Session State (so it remembers connection)
 if 'brain' not in st.session_state:
-    st.session_state.brain = RAGBrain()
+    st.session_state.brain = AgentBrain()
 
 # Sidebar: File Uploader
 with st.sidebar:
